@@ -1,12 +1,12 @@
 # LeetCode solutions — Siddharth Pal
 
-96 problems solved · Easy 45 · Medium 49 · Hard 2 · Python (Two Sum in C++), SQL in MySQL
+100 problems solved · Easy 45 · Medium 53 · Hard 2 · Python (Two Sum in C++), SQL in MySQL
 
 Each folder holds the problem statement (`README.md`) and my solution. Folders from 2025 were synced by LeetSync; solutions from Oct 2026 onward are part of my interview prep and note the approach and complexity.
 
 ## By topic
 
-### Arrays & Hashing (19)
+### Arrays & Hashing (20)
 
 | Problem | Difficulty | Solution |
 |---|---|---|
@@ -20,6 +20,7 @@ Each folder holds the problem statement (`README.md`) and my solution. Folders f
 | [Majority Element II](https://leetcode.com/problems/majority-element-ii) | Medium | [code](229-majority-element-ii/majority-element-ii.py) |
 | [Valid Anagram](https://leetcode.com/problems/valid-anagram) | Easy | [code](242-valid-anagram/valid-anagram.py) |
 | [Missing Number](https://leetcode.com/problems/missing-number) | Easy | [code](268-missing-number/missing-number.py) |
+| [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | Medium | [code](347-top-k-frequent-elements/top-k-frequent-elements.py) |
 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency) | Medium | [code](451-sort-characters-by-frequency/sort-characters-by-frequency.py) |
 | [Monotonic Array](https://leetcode.com/problems/monotonic-array) | Easy | [code](932-monotonic-array/monotonic-array.py) |
 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | Easy | statement only |
@@ -56,12 +57,15 @@ Each folder holds the problem statement (`README.md`) and my solution. Folders f
 | [String Compression](https://leetcode.com/problems/string-compression) | Medium | [code](443-string-compression/string-compression.py) |
 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs) | Medium | [code](1798-max-number-of-k-sum-pairs/max-number-of-k-sum-pairs.py) |
 
-### Sliding Window (5)
+### Sliding Window (8)
 
 | Problem | Difficulty | Solution |
 |---|---|---|
+| [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters) | Medium | [code](3-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters.py) |
 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) | Easy | [code](121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.py) |
+| [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement) | Medium | [code](424-longest-repeating-character-replacement/longest-repeating-character-replacement.py) |
 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i) | Easy | [code](643-maximum-average-subarray-i/maximum-average-subarray-i.py) |
+| [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets) | Medium | [code](904-fruit-into-baskets/fruit-into-baskets.py) |
 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii) | Medium | [code](1046-max-consecutive-ones-iii/max-consecutive-ones-iii.py) |
 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length) | Medium | [code](1567-maximum-number-of-vowels-in-a-substring-of-given-length/maximum-number-of-vowels-in-a-substring-of-given-length.py) |
 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element) | Medium | [code](1586-longest-subarray-of-1s-after-deleting-one-element/longest-subarray-of-1s-after-deleting-one-element.py) |
